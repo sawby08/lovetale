@@ -24,7 +24,7 @@ require(data.encounterPath .. 'waves')
 
 data.enemyData = {
     {
-        ----==== BASIC INFORMATION ====----
+        -- Enemy information
         name = "Enemy 1",
         description = "[clear]* Freakishly tall.",
         status = "alive",
@@ -39,7 +39,7 @@ data.enemyData = {
         y = 34,
         dodgeOffset = -100,
 
-        -----==== ACTS ====----
+        -- Acts
         acts = {
             {
                 name = 'Talk',
@@ -88,7 +88,7 @@ data.enemyData = {
         },
 
         doAnimation = true,
-        ----==== ENEMY SPRITE SEGMENTS ====----
+        -- Enemy segments
         segments = {
             imagePath = data.encounterPath .. "images/test1.png",
             color = {1, 1, 1},
@@ -106,7 +106,7 @@ data.enemyData = {
     },
 
     {
-        ----==== BASIC INFORMATION ====----
+        -- Enemy information
         name = "Enemy 2",
         description = "[clear]* The other half of the test\n  site.",
         status = "alive",
@@ -121,7 +121,7 @@ data.enemyData = {
         y = 140,
         dodgeOffset = -100,
 
-        -----==== ACTS ====----
+        -- Acts
         acts = {
             {
                 name = 'Smile',
@@ -136,7 +136,7 @@ data.enemyData = {
         },
 
         doAnimation = true,
-        ----==== ENEMY SPRITE SEGMENTS ====----
+        -- Enemy segments
         segments = {
             {
             imagePath = data.encounterPath .. "images/test2.png",
@@ -156,11 +156,11 @@ data.enemyData = {
     }
 }
 
-----==== CALL STUFF FROM OTHER FILES ====----
+-- Call stuff from other files
 wavesSetup(data)
 eventsSetup(data)
 
-----==== PLAYER CONFIGURATION ====----
+-- Player config
 data.playerLove = 1
 data.playerName = "Sawby"
 data.playerInventory = {11, 1, 1, 23, 17, 19, 19, 52}
